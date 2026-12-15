@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久宗一区_久宗一区品牌社区_久宗一区生活方式平台</title>
+<meta name="description" content="久宗一区是面向城市生活者的品牌社区平台，聚合品牌故事、空间营造、会员服务与精选资讯，连接人、内容与日常美好生活。">
+<meta name="keywords" content="久宗一区,久宗一区品牌社区,久宗一区生活方式平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiuzong-one.cn/">
+<meta property="og:title" content="久宗一区_久宗一区品牌社区_久宗一区生活方式平台">
+<meta property="og:description" content="久宗一区聚合品牌故事、空间营造、会员服务与精选资讯，连接人、内容与日常美好生活。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#154f63;
+  --brand-light:#6fb3c4;
+  --accent:#e0a458;
+  --accent-soft:#f6e7d2;
+  --ink:#1d2b32;
+  --ink-soft:#4a5b63;
+  --line:#dbe4e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,79,99,.10);
+  --shadow-lg:0 14px 40px rgba(21,79,99,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.2rem)}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(244,248,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.28rem;color:var(--brand-deep);letter-spacing:.06em;display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:12px;height:12px;border-radius:3px;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);padding:.2rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent)}
+.nav-toggle{display:none;font-size:1.5rem;line-height:1;color:var(--brand-deep);padding:.2rem .5rem;border-radius:8px}
+.nav-toggle:focus-visible{outline:2px solid var(--brand)}
+
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 6vw 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%}
+  .nav-links a{display:block;width:100%;padding:.7rem 0;border-bottom:1px solid var(--line)}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,var(--brand-light));color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(224,164,88,.35),transparent 55%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,7vw,5rem) 0}
+.hero h1{color:#fff;margin-bottom:1rem;text-shadow:0 2px 18px rgba(0,0,0,.14)}
+.hero p{color:#e6f2f5;font-size:clamp(.98rem,2vw,1.08rem);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:.35rem .85rem;border-radius:999px;font-size:.84rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.22s;border:2px solid transparent}
+.btn-primary{background:var(--accent);color:#3b2508}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0b56c;color:#3b2508;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,164,88,.4)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:var(--radius);box-shadow:var(--shadow-lg);border:4px solid rgba(255,255,255,.22)}
+.hero-stat{position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--ink);border-radius:12px;padding:.75rem 1.1rem;box-shadow:var(--shadow-lg);font-size:.85rem}
+.hero-stat strong{display:block;font-size:1.3rem;color:var(--brand-deep)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stat{position:static;margin-top:1rem;display:inline-block}
+}
+
+/* Section shell */
+section{padding:clamp(2.8rem,6vw,4.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head h2{position:relative;padding-left:.85rem}
+.section-head h2::before{content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:6px;border-radius:4px;background:linear-gradient(var(--brand),var(--accent))}
+.section-head p{color:var(--ink-soft);margin-top:.7rem}
+.alt-bg{background:#fff}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem}
+.about-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.fact{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center}
+.fact strong{display:block;color:var(--brand-deep);font-size:1.25rem}
+.fact span{font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+
+/* Cards / features */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{color:var(--brand-deep)}
+.card-body p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.card-tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#7a5216;padding:.18rem .6rem;border-radius:999px;align-self:flex-start}
+
+/* Timeline */
+.timeline{position:relative;border-left:3px solid var(--line);margin-left:.6rem;padding-left:1.6rem;display:flex;flex-direction:column;gap:1.6rem}
+.timeline-item{position:relative}
+.timeline-item::before{content:"";position:absolute;left:-2.16rem;top:.4rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.timeline-item h3{color:var(--brand-deep);margin-bottom:.25rem}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.timeline-item p{color:var(--ink-soft);font-size:.93rem;margin-top:.3rem}
+
+/* Search & filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 260px;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff;transition:.2s}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.14)}
+.search-box input{flex:1;border:none;padding:.7rem 1.1rem;font-size:.95rem;outline:none;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem 1rem;border-radius:999px;font-size:.86rem;transition:.2s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+.no-result.show{display:block}
+
+/* Insight */
+.insight-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.insight-list{display:flex;flex-direction:column;gap:1rem}
+.insight-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;transition:.22s}
+.insight-item:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.insight-num{font-weight:800;color:var(--brand-light);font-size:1.3rem;line-height:1.2}
+.insight-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.2rem}
+.insight-item p{font-size:.9rem;color:var(--ink-soft)}
+.insight-side img{border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:1rem}
+.insight-side blockquote{background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#e9f4f7;border-radius:var(--radius);padding:1.3rem 1.4rem;font-size:.95rem;line-height:1.8}
+.insight-side blockquote cite{display:block;margin-top:.7rem;font-style:normal;font-size:.82rem;color:var(--accent)}
+@media (max-width:820px){.insight-grid{grid-template-columns:1fr}}
+
+/* Interaction / engagement */
+.engagement{background:linear-gradient(160deg,#0f3f50,#1f6f8b);color:#e9f4f7}
+.engagement .section-head h2{color:#fff}
+.engagement .section-head h2::before{background:linear-gradient(var(--accent),#fff)}
+.engagement .section-head p{color:#c6e2e9}
+.article-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.4rem 1.5rem;backdrop-filter:blur(4px)}
+.article-card h3{color:#fff;margin-bottom:.5rem}
+.article-card p{color:#cfe6ec;font-size:.93rem}
+.article-meta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.3rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.18)}
+.act-btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;color:#eaf5f8;transition:.2s}
+.act-btn:hover,.act-btn:focus-visible{background:rgba(255,255,255,.16);border-color:#fff}
+.act-btn.active{background:var(--accent);border-color:var(--accent);color:#3b2508;font-weight:600}
+.comment-panel{display:none;margin-top:1.2rem}
+.comment-panel.open{display:block}
+.comment-panel textarea{width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;padding:.7rem .9rem;font-family:inherit;font-size:.9rem;resize:vertical;min-height:80px}
+.comment-panel textarea::placeholder{color:#a9cdd6}
+.comment-panel button{margin-top:.7rem;background:var(--accent);color:#3b2508;font-weight:600;padding:.5rem 1.2rem;border-radius:999px}
+.comment-note{font-size:.82rem;color:#a9cdd6;margin-top:.5rem}
+.share-tip{font-size:.82rem;color:var(--accent);margin-top:.6rem;opacity:0;transition:.3s}
+.share-tip.show{opacity:1}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);font-size:.98rem}
+.faq-q:hover{background:var(--bg)}
+.faq-q .arrow{transition:.25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-soft);font-size:.92rem}
+
+/* Footer */
+.site-footer{background:#12313d;color:#bcd7df;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.footer-grid ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.footer-grid a{color:#bcd7df}
+.footer-grid a:hover,.footer-grid a:focus-visible{color:var(--accent)}
+.footer-brand p{color:#8fb4bf;font-size:.88rem;max-width:26em;margin-top:.6rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:#7fa4af;font-size:.82rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* Back to top */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.25s;z-index:60;font-size:1.2rem}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent);color:#3b2508}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12313d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;transition:.3s;z-index:80;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{position:fixed;inset:0;background:rgba(12,34,42,.55);display:none;place-items:center;z-index:90;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem 1.7rem;box-shadow:var(--shadow-lg);position:relative}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin-bottom:1rem}
+.modal .close{position:absolute;right:.9rem;top:.7rem;font-size:1.3rem;color:var(--ink-soft);line-height:1}
+.modal .close:hover{color:var(--brand)}
+.modal form{display:flex;flex-direction:column;gap:.6rem}
+.modal input,.modal textarea{border:1px solid var(--line);border-radius:9px;padding:.6rem .8rem;font-family:inherit;font-size:.9rem;outline:none}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.14)}
+.modal button[type=submit]{background:var(--brand);color:#fff;padding:.65rem;border-radius:9px;font-weight:600;margin-top:.3rem}
+.modal button[type=submit]:hover{background:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="久宗一区 首页">久宗一区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于久宗一区</a></li>
+        <li><a href="#programs">品牌板块</a></li>
+        <li><a href="#stories">社区动态</a></li>
+        <li><a href="#insight">深度观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>久宗一区：把日常过成值得反复回访的品牌社区</h1>
+        <p>久宗一区是一个以城市生活为底色的品牌社区平台。我们围绕空间营造、会员服务、内容共创与在地连接，持续输出可感知、可参与、可延续的生活方式方案，让每一次到访都有新的发现。</p>
+        <div class="hero-tags">
+          <span>品牌社区</span><span>空间营造</span><span>会员服务</span><span>城市生活</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">了解品牌板块</a>
+          <a class="btn btn-ghost" href="#contact">成为社区伙伴</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70" alt="久宗一区品牌社区共享空间内的会客与交流场景" width="900" height="600" loading="eager">
+        <div class="hero-stat"><strong>18,600+</strong>社区注册成员</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于久宗一区</h2>
+        <p>久宗一区以「社区即品牌」为核心理念，把空间、内容与人放在同一个体系里运营。我们相信，一个有生命力的品牌社区，需要稳定的空间载体、持续的内容供给和真实的成员关系。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>久宗一区起步于城市更新背景下的社区营造实践。从最初的一处共享客厅，到如今覆盖阅读、茶饮、展陈、亲子与轻办公的复合型社区场景，久宗一区始终把「可持续的日常」作为设计出发点，而非一次性的流量入口。</p>
+          <p>在久宗一区的体系里，品牌不是冷冰冰的标识，而是由一次次真实相遇累积起来的信任。我们为成员提供稳定的活动节奏、可参与的内容生产机制，以及与在地品牌共同成长的合作通道。</p>
+          <p>久宗一区坚持长期主义：空间按季度微更新，内容按月策划，成员关系按年度维护。我们更在意三年之后社区是否仍然有人愿意常来，而不是一周之内的热度曲线。</p>
+          <div class="about-facts">
+            <div class="fact"><strong>6 年</strong><span>社区运营经验</span></div>
+            <div class="fact"><strong>42 场</strong><span>年度品牌活动</span></div>
+            <div class="fact"><strong>96%</strong><span>成员年度续留率</span></div>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="久宗一区社区成员围坐交流的日常场景" width="900" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="container">
+      <div class="section-head">
+        <h2>久宗一区六大品牌板块</h2>
+        <p>围绕城市生活的完整一天，久宗一区把服务拆解成六个可独立参与、又能彼此连通的板块，成员可以按自己的节奏选择入口。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="久宗一区阅读空间内的书架与安静阅读区" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">阅读</span>
+            <h3>久宗一区阅读客厅</h3>
+            <p>以主题书单驱动的社区阅读空间，每月更新选书方向，配套共读会与作者对谈，让阅读从个人行为变成可交流的公共生活。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=70" alt="久宗一区茶饮吧台的日常出品场景" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">茶饮</span>
+            <h3>久宗一区日常茶事</h3>
+            <p>以当季风味为线索的茶饮与轻食，强调稳定出品与可复购的日常感，为社区成员提供一个愿意常坐下来的角落。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=70" alt="久宗一区展陈空间中的小型展览现场" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">展陈</span>
+            <h3>久宗一区小型展陈</h3>
+            <p>每季度一场的小型主题展，聚焦城市器物、在地手艺与生活影像，为社区引入新的观看角度与讨论话题。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="久宗一区亲子活动区内的儿童手工体验" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">亲子</span>
+            <h3>久宗一区亲子工坊</h3>
+            <p>面向家庭的周末手作与自然教育课程，强调陪伴质量而非技能速成，让家长与孩子在同一个空间里各有所得。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" alt="久宗一区轻办公区域的独立工位" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">轻办公</span>
+            <h3>久宗一区共享工位</h3>
+            <p>提供灵活的日租与月租工位，配套会议与打印服务，服务自由职业者与小型团队，让工作与社区生活自然衔接。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=700&q=70" alt="久宗一区社区活动现场的人群互动" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">活动</span>
+            <h3>久宗一区社区活动</h3>
+            <p>以成员共创为核心的活动机制，从主题夜市到邻里分享会，让每个人都有机会成为内容的生产者而非旁观者。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>久宗一区社区动态</h2>
+        <p>以下为久宗一区近期活动与成员故事摘录。你可以用关键词搜索，或通过标签筛选想了解的内容方向。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="storySearch" placeholder="搜索久宗一区动态，如：阅读、亲子、展陈" aria-label="搜索社区动态">
+        </div>
+        <div class="chips" id="storyChips" role="group" aria-label="动态标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="阅读">阅读</button>
+          <button class="chip" data-tag="活动">活动</button>
+          <button class="chip" data-tag="亲子">亲子</button>
+          <button class="chip" data-tag="展陈">展陈</button>
+        </div>
+      </div>
+      <div class="card-grid" id="storyGrid">
+        <article class="card" data-tag="阅读">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="久宗一区秋季主题书单共读会现场" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">阅读</span>
+            <h3>秋季共读计划开启</h3>
+            <p>久宗一区阅读客厅公布本季书单，围绕城市与迁徙主题展开四场共读，成员可现场借阅并参与月末分享。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="活动">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="久宗一区邻里分享会成员围桌交流" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">活动</span>
+            <h3>邻里分享会第 12 期</h3>
+            <p>本期由三位社区成员带来各自的职业故事，从烘焙到旧物修复，分享会结束后设有自由交流环节。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="亲子">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="久宗一区亲子工坊中的自然材料手作课堂" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">亲子</span>
+            <h3>周末亲子手作课</h3>
+            <p>以自然材料为媒材的亲子工坊开放报名，课程强调过程陪伴，适合 5 至 10 岁儿童与家长共同参与。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="展陈">
+          <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=700&q=70" alt="久宗一区展陈空间内的城市器物主题展" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">展陈</span>
+            <h3>城市器物主题展开幕</h3>
+            <p>展览聚焦日常器物的使用痕迹与修复故事，现场设置可触摸展区，鼓励观众以更近的距离理解手作。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到相关动态，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <h2>久宗一区深度观察</h2>
+        <p>久宗一区团队对社区营造、品牌关系与城市生活的持续记录。我们愿意把方法、取舍和阶段性判断公开出来，与同行者共同讨论。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="insight-list">
+          <div class="insight-item">
+            <span class="insight-num">01</span>
+            <div>
+              <h3>为什么久宗一区先做关系，再做规模</h3>
+              <p>社区的价值来自成员之间的稳定连接。久宗一区把年度目标从「新增多少人」调整为「留下多少人」，并把运营资源优先投向关系维护。</p>
+            </div>
+          </div>
+          <div class="insight-item">
+            <span class="insight-num">02</span>
+            <div>
+              <h3>空间微更新的节奏感</h3>
+              <p>久宗一区每季度进行一次小规模空间调整，保留成员熟悉的动线，同时引入新的观看角度，让熟悉感与新鲜感保持平衡。</p>
+            </div>
+          </div>
+          <div class="insight-item">
+            <span class="insight-num">03</span>
+            <div>
+              <h3>内容共创的边界在哪</h3>
+              <p>成员共创并不等于完全放手。久宗一区设定清晰的选题框架与编辑支持，让表达更有质量，也避免社区内容被短期热点带偏。</p>
+            </div>
+          </div>
+          <div class="insight-item">
+            <span class="insight-num">04</span>
+            <div>
+              <h3>在地品牌的长期合作方式</h3>
+              <p>久宗一区更倾向与在地品牌建立年度合作，而非一次性联名。共享客群、共同策划、共同承担成本，是更稳的合作结构。</p>
+            </div>
+          </div>
+        </div>
+        <div class="insight-side">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=70" alt="久宗一区团队在社区空间内讨论活动方案" width="800" height="520" loading="lazy">
+          <blockquote>
+            「久宗一区最看重的不是一次活动的热闹，而是活动结束后，成员之间是否还愿意继续保持联系。」
+            <cite>—— 久宗一区运营团队</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="engagement" id="engagement">
+    <div class="container">
+      <div class="section-head">
+        <h2>久宗一区成员互动</h2>
+        <p>读到这里的你，也欢迎留下一点痕迹。点赞、收藏、评论与分享都会实时反馈，你的参与会被记录在这个页面上。</p>
+      </div>
+      <div class="article-card">
+        <h3>本周社区手记：把时间留给邻里</h3>
+        <p>这一周的久宗一区比往常安静一些，但交流的质量更高。周三的共读会只有九个人，却聊了两个半小时；周五的茶事区临时变成了旧物修复角，几位成员带来了各自动手修好的小物件。我们越来越确信，社区不需要一直热闹，它需要的是可预期的稳定和愿意留下的成员。</p>
+        <div class="article-meta">
+          <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="act-btn" id="copyBtn">⧉ 复制链接</button>
+          <button class="act-btn" id="commentBtn" aria-expanded="false">💬 评论</button>
+          <button class="act-btn" id="shareBtn">↗ 分享</button>
+        </div>
+        <p class="share-tip" id="shareTip">分享提示：已生成页面链接，可粘贴给朋友一起关注久宗一区。</p>
+        <div class="comment-panel" id="commentPanel">
+          <textarea id="commentText" placeholder="写下你对久宗一区这条手记的想法……" aria-label="评论内容"></textarea>
+          <button id="commentSubmit">发表评论</button>
+          <p class="comment-note" id="commentNote">评论将以本地演示形式记录，不会上传服务器。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>久宗一区常见问题</h2>
+        <p>关于参与方式、空间使用与合作洽谈的高频问题，集中整理如下，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入久宗一区成为社区成员？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>你可以通过页面底部的联系表单提交申请，或到访久宗一区线下空间现场登记。注册后即可参与公开活动，并接收月度社区简报。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久宗一区的共享工位支持长期租赁吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>支持。共享工位提供日租、月租与季度租三种方案，月租及以上可使用会议室额度。具体价格与档期请通过联系我们页面咨询。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌方可以申请在久宗一区举办活动吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>可以。我们欢迎与社区调性相符的品牌合作，优先考虑内容共创型活动。请提交活动主题、目标人群与初步方案，运营团队会在五个工作日内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久宗一区的活动信息在哪里查看？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>活动信息会同步更新在本页「社区动态」板块与月度简报中。你也可以在动态区使用关键词搜索，快速定位感兴趣的活动方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区是否提供亲子活动的长期课程？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>久宗一区亲子工坊以季度为单位开设系列课程，同时保留单次体验名额。长期课程优先向社区成员开放报名，名额有限。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>联系久宗一区</h2>
+        <p>无论你是想成为社区成员、寻求空间合作，还是希望与久宗一区共同策划内容，都欢迎留下信息。我们会在工作日内回复。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>久宗一区运营中心位于城市更新片区的核心位置，周边交通便利，步行可达地铁与公交枢纽。日常开放时间为每日 09:00 至 21:00，节假日安排以月度公告为准。</p>
+          <p>合作咨询请说明合作类型、预期时间与预算范围，便于我们快速判断可行方案。媒体采访与内容授权请单独注明，我们会安排对应同事对接。</p>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="openModal">提交合作意向</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="久宗一区运营中心前台与接待区域" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>久宗一区</h3>
+        <p>久宗一区是面向城市生活者的品牌社区平台，以空间、内容与关系为核心，持续经营可持续的日常。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于久宗一区</a></li>
+          <li><a href="#programs">品牌板块</a></li>
+          <li><a href="#stories">社区动态</a></li>
+          <li><a href="#insight">深度观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#contact">成员申请</a></li>
+          <li><a href="#contact">空间合作</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>开放时间：09:00–21:00</li>
+          <li>合作邮箱：hello@jiuzong-one.cn</li>
+          <li>社区热线：400-000-0000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久宗一区 品牌社区平台</span>
+      <span>久宗一区 · 让日常有据可循</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交合作意向</h3>
+    <p>请填写基本信息，久宗一区团队会在五个工作日内与你联系。</p>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="你的称呼" required aria-label="你的称呼">
+      <input type="email" name="email" placeholder="联系邮箱" required aria-label="联系邮箱">
+      <textarea name="msg" rows="3" placeholder="合作类型与简要说明" aria-label="合作说明"></textarea>
+      <button type="submit">提交意向</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "久宗一区",
+  "url": "https://www.jiuzong-one.cn/",
+  "description": "久宗一区是面向城市生活者的品牌社区平台，聚合品牌故事、空间营造、会员服务与精选资讯。",
+  "foundingDate": "2020",
+  "areaServed": "CN",
+  "sameAs": ["https://www.jiuzong-one.cn/about"]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Search & filter
+  var searchInput = document.getElementById('storySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#storyChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === 'all' || tag === activeTag);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Like
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.innerHTML = (liked ? '♥' : '♡') + ' 点赞 <span id="likeCount">' + (liked ? baseLikes + 1 : baseLikes) + '</span>';
+    likeCount = document.getElementById('likeCount');
+    showToast(liked ? '已点赞，感谢支持久宗一区' : '已取消点赞');
+  });
+
+  // Favorite
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏该内容' : '已取消收藏');
+  });
+
+  // Copy link
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制'); });
+    }else{
+      showToast('当前环境不支持自动复制，链接为：' + link);
+    }
+  });
+
+  // Comment
+  var commentBtn = document.getElementById('commentBtn');
+  var commentPanel = document.getElementById('commentPanel');
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentText = document.getElementById('commentText');
+  var commentNote = document.getElementById('commentNote');
+  commentBtn.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  commentSubmit.addEventListener('click', function(){
+    var val = commentText.value.trim();
+    if(!val){ showToast('请先写下评论内容'); return; }
+    commentNote.textContent = '评论已提交（本地演示）：' + val.slice(0, 40) + (val.length > 40 ? '…' : '');
+    commentText.value = '';
+    showToast('评论已提交');
+  });
+
+  // Share
+  var shareBtn = document.getElementById('shareBtn');
+  var shareTip = document.getElementById('shareTip');
+  shareBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: link }).catch(function(){});
+    }
+    shareTip.classList.add('show');
+    setTimeout(function(){ shareTip.classList.remove('show'); }, 3600);
+    showToast('已生成分享入口');
+  });
+
+  // Modal
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var contactForm = document.getElementById('contactForm');
+  function openM(){ modalMask.classList.add('show'); }
+  function closeM(){ modalMask.classList.remove('show'); }
+  openModal.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeM(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeM(); });
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeM();
+    contactForm.reset();
+    showToast('意向已提交，久宗一区将尽快联系你');
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+        </html>
